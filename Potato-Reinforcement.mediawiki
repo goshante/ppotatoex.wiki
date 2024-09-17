@@ -1,0 +1,26 @@
+== Potato Reinforcement effect ==
+'''Potato Reinforcement''' — this is new potion effect from '''Potato Craft Expansion''' mod. It can exist in Potion, Splash potion, Lingering Potion or Tipper Arrow forms. 
+== Effect description ==
+Grants '''0.1 HP''' regeneration multiplied by effect level per tick. For example '''Potato Reinforcement I''' will grant you '''2 HP''' regeneration per second.<br>
+Also this effect resets fall distance and removes all <u>Negative</u> and <u>Neutral</u> effects every tick, this allows carrier of this effect to fall without damage and makes him immune to all negative and neutral effects.<br><br>
+
+When this effect is placed some other effects are applied.
+== Effects applied by Potato Reinforcement ==
+=== Damage Resistance ===
+'''Duration''': Same as Potato Reinforcement<br>
+'''Effect level''': Same as Potato Reinforcement
+=== Absorption ===
+'''Duration''': Same as Potato Reinforcement<br>
+'''Effect level''': Same as Potato Reinforcement
+=== Damage Boost ===
+'''Duration''': Same as Potato Reinforcement<br>
+'''Effect level''': Same as Potato Reinforcement
+=== Night Vision ===
+'''Duration''': x3 from Potato Reinforcement<br>
+'''Effect level''': III
+=== Water Breathing ===
+'''Duration''': x3 from Potato Reinforcement<br>
+'''Effect level''': I
+=== Fire Resistance ===
+'''Duration''': x3 from Potato Reinforcement<br>
+'''Effect level''': I
