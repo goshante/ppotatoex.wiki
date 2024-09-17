@@ -3,8 +3,8 @@
 Notice that this potion and the most of potions described<br>
 below are using <u>Thick Potion</u> as a base.<br><br>
 Very strong potion that grants you many effects<br>
-and [[Potato Reinforcement]] effect. There is a dedicated [[Potato Reinforcement|article]]<br>
-for this effect. Please, read if you want to know what does this potion do.<br><br>
+and [[Potato Reinforcement]] effect. There is a dedicated [[Potato Reinforcement|article]] for this effect.<br>
+Please, read if you want to know what does this potion do.<br><br>
 '''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
 '''Can be enchanted with''': (Not allowed)<br>
 Granted Effects: '''Potato Reinforcement II (Level III for stronger version)'''<br>
