@@ -65,9 +65,17 @@ Usable in '''brewing'''.
 | == Arrow or Poison ==
 Alternative recipe for Arrow of Poison from Minecraft.<br>
 Uses [[Brewing recipes|Bottle of Potato Poison]] in it's recipe.<br>
-Applied Effects: '''Poison I''' (5 seconds)<br><br><br><br>
+Applied Effects: '''Poison I''' (5 seconds)<br><br>
 Usable in '''combat'''.
 | <img src="https://github.com/user-attachments/assets/eca6ad85-4b2b-4b91-b253-1c7f544149cb">
+|}
+{| 
+| == Arrow or Return ==
+The only tipped arrow recipe that requires simple<br>potion instead of lingering to craft tipped arrows.<br>
+Uses [[Brewing recipes|Potion of Return]] in it's recipe.<br>
+Applied Effects: [[Brewing recipes|Return]] (Instant)<br><br>
+Usable in '''combat'''.
+| <img src="https://github.com/user-attachments/assets/efa2b444-8249-419e-8886-17874b68c8e1">
 |}
 
 
