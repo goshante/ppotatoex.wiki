@@ -1,0 +1,12 @@
+{| 
+| <img src="https://github.com/user-attachments/assets/a7efee6d-7443-435c-bd44-e55f416346b9">
+| == Potato Craft Expansion ==
+'''Latest version''': v1.0
+<br>'''Supported Minecraft versions''':<br> 1.20.1 (Forge)<br>1.21.1 (NeoForge)
+|}
+
+== Description ==
+'''Potato Craft Expansion''' — it's a Minecraft mod that adds a variety of crafting and brewing recipes using Potatoes, Poisonous Potatoes, Thick Potions, and other items. It introduces new, interesting, and unique potions and items that make gameplay more entertaining. <u>For a smoother experience with this mod, please use the JEI mod to access all crafting and brewing recipes in-game.
+
+== Crafting and Brewing recipes ==
+For visit [[Crafting recipes]] or [[Brewing recipes]] pages. 
