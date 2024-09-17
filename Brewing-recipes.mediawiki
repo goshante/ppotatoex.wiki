@@ -5,16 +5,21 @@ below are using <u>Thick Potion</u> as a base.<br><br>
 Very strong potion that grants you many effects<br>
 and [[Potato Reinforcement]] effect. There is a dedicated [[Potato Reinforcement|article]] for this effect.<br>
 Please, read if you want to know what does this potion do.<br><br>
+
+'''Base''': Thick Potion<br>
 '''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
 '''Can be enchanted with''': (Not allowed)<br>
 Granted Effects: '''Potato Reinforcement II (Level III for stronger version)'''<br>
+'''Available forms''': Regular, Stronger, Longer, Splash, Lingering<br>
 (20 seconds regular version, 60 longer and 12.5 stronger)<br><br>
-Usable in '''crafting''', '''brewing''' and as a drink.
+Usable in '''brewing''' and as a potion.
 | <img src="https://github.com/user-attachments/assets/1ec043f3-4cee-4f1a-9852-25a8faf1fb90">
 |}
 {| 
 | == Bottle of Potato Poison ==
 Not a potion. Utility item that utilizes item durability in crafting and '''drinkable'''.<br>
+
+'''Base''': Thick Potion<br>
 '''Catalyst''': [[Crafting recipes|Great Poisonous Potato]]<br>
 '''Durability''': 8<br>
 '''Can be enchanted with''': (Not allowed)<br><br>
@@ -34,9 +39,43 @@ it is fully blocked.<br><br>
 Cannot protect from fall, drown,<br>
 starve, thorns, cramming, suffocating, lava, cactus,<br>
 freezing, explosion and another reflected damage. <br><br>
+
+'''Base''': Thick Potion<br>
 '''Catalyst''': [[Crafting recipes|Golden Great Potato]]<br>
 '''Duration''': 7.5 seconds (15 for longer potion)<br>
-Granted Effects: '''Reflection I'''<br><br>
-Usable in '''crafting''', '''brewing''' and as a drink.
+Granted Effects: '''Reflection I'''<br>
+'''Available forms''': Regular, Longer, Splash, Lingering<br><br>
+Usable in '''brewing''' and as a potion.
 | <img src="https://github.com/user-attachments/assets/bdd142d7-e62c-4d00-a573-4402c41dcfb6">
+|}
+{| 
+| == Potion of Darkness ==
+Grants Darkness effect from Minecraft.<br><br>
+
+'''Base''': Thick Potion<br>
+'''Catalyst''': Echo Shard<br>
+'''Duration''': 20 seconds (60 for longer potion)<br>
+Granted Effects: '''Darkness I'''<br>
+'''Available forms''': Regular, Longer, Splash, Lingering<br><br>
+Usable in '''brewing''' and as a potion.
+| <img src="https://github.com/user-attachments/assets/1dc85760-1a68-4299-9bf0-28b5b1c8d84e">
+|}
+{| 
+| == Potion of Return ==
+Instantly teleports affected player to his last death location.<br>
+Also applies a '''Weakness V''' effect to affected entity.<br>
+Teleportation works only once per life for every player.<br>
+But Weakness effect is always applied.<br>
+Teleportation can only be applied to players, while<br>
+Weakness effect is applied to every affected entity.<br><br>
+
+Can teleport is cross-dimensional.<br><br>
+
+'''Base''': Potion of Darkness<br>
+'''Catalyst''': Fermented Spider Eye<br>
+'''Duration''': Instant<br>
+Granted Effects: '''Return''', '''Weakness V''' (10 seconds)<br>
+'''Available forms''': Regular <i>(Splash and Lingering are uncraftable)</i><br><br>
+Usable as a potion.
+| <img src="https://github.com/user-attachments/assets/bf561194-f76b-458a-9a20-e41cf249f265">
 |}
