@@ -76,6 +76,6 @@ Can teleport is cross-dimensional.<br><br>
 '''Duration''': Instant<br>
 Granted Effects: '''Return''', '''Weakness V''' (10 seconds)<br>
 '''Available forms''': Regular <i>(Splash and Lingering are uncraftable)</i><br><br>
-Usable as a potion.
+Usable as a potion and for [[Crafting recipes|crafting arrows]] from it's regular form.
 | <img src="https://github.com/user-attachments/assets/bf561194-f76b-458a-9a20-e41cf249f265">
 |}
