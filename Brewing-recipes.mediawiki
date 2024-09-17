@@ -12,7 +12,7 @@ Please, read if you want to know what does this potion do.<br><br>
 Granted Effects: '''Potato Reinforcement II (Level III for stronger version)'''<br>
 '''Available forms''': Regular, Stronger, Longer, Splash, Lingering<br>
 (20 seconds regular version, 60 longer and 12.5 stronger)<br><br>
-Usable in '''brewing''' and as a potion.
+Usable in '''brewing''', as a potion and for crafting arrows.
 | <img src="https://github.com/user-attachments/assets/1ec043f3-4cee-4f1a-9852-25a8faf1fb90">
 |}
 {| 
@@ -45,7 +45,7 @@ freezing, explosion and another reflected damage. <br><br>
 '''Duration''': 7.5 seconds (15 for longer potion)<br>
 Granted Effects: '''Reflection I'''<br>
 '''Available forms''': Regular, Longer, Splash, Lingering<br><br>
-Usable in '''brewing''' and as a potion.
+Usable in '''brewing''', as a potion and for crafting arrows.
 | <img src="https://github.com/user-attachments/assets/bdd142d7-e62c-4d00-a573-4402c41dcfb6">
 |}
 {| 
@@ -57,7 +57,7 @@ Grants Darkness effect from Minecraft.<br><br>
 '''Duration''': 20 seconds (60 for longer potion)<br>
 Granted Effects: '''Darkness I'''<br>
 '''Available forms''': Regular, Longer, Splash, Lingering<br><br>
-Usable in '''brewing''' and as a potion.
+Usable in '''brewing''', as a potion and for crafting arrows.
 | <img src="https://github.com/user-attachments/assets/1dc85760-1a68-4299-9bf0-28b5b1c8d84e">
 |}
 {| 
@@ -79,3 +79,28 @@ Granted Effects: '''Return''', '''Weakness V''' (10 seconds)<br>
 Usable as a potion and for [[Crafting recipes|crafting arrows]] from it's regular form.
 | <img src="https://github.com/user-attachments/assets/bf561194-f76b-458a-9a20-e41cf249f265">
 |}
+{| 
+| == Potion of Haste ==
+Grants Haste effect from Minecraft (Increases mining speed).<br><br>
+
+'''Base''': Thick Potion<br>
+'''Catalyst''': [[Crafting recipes|Great Potato]]<br>
+'''Duration''': 3 minutes (8 for longer potion, 1:30 for stronger and 3 for extra strong)<br>
+Granted Effects: '''Haste I''' (Level II for stronger and III for extra strong)<br>
+'''Available forms''': Regular, Stronger, Extra Strong, Longer, Splash, Lingering<br><br>
+Usable in '''brewing''', as a potion  and for crafting arrows.
+| <img src="https://github.com/user-attachments/assets/f43671a5-a8d3-4f2b-8253-64838d147025">
+|}
+{| 
+| == Extra Strong Potions ==
+Grants Haste effect from Minecraft (Increases mining speed).<br><br>
+
+'''Base''': [Any simple Minecraft potion that has stronger versions]<br>
+'''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
+'''Duration''': Same as simple version<br>
+Granted Effects: Same as simple potion, but always level V (Level III for Haste)<br>
+'''Available forms''': Regular, Splash, Lingering<br><br>
+Usable as a potion and for crafting arrows.
+| <img src="https://github.com/user-attachments/assets/f43671a5-a8d3-4f2b-8253-64838d147025">
+|}
+![extra_strong](https://github.com/user-attachments/assets/6e4a8a9f-c219-4c26-ba98-6e1f6e31a589)
