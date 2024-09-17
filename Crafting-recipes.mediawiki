@@ -8,33 +8,41 @@ Usable as a '''Potato''' storage block and as a building block.<br>'''Tools''': 
 | == Poisonous Potato Block ==
 Not edible.<br><br>
 Usable as a '''Poisonous Potato''' storage block and as a building block.<br>'''Tools''': Pickaxe, Axe
-| <img src="https://github.com/user-attachments/assets/4ed7d29a-ae91-463c-b1ec-c11280e15bcc">
+| <img src="https://github.com/user-attachments/assets/12d70862-c2d5-428b-aa8e-c4a0ad5f85a4">
 |}
 {| 
 | == Great Poisonous Potato ==
 This is the first item you'll be interested to craft. And yes, it is still poisonous.<br>
 It is still edible, restores 4 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Poison IV''' (15 seconds)<br><br>
-Usable in '''crafting''' and '''brewing'''.
+Usable in '''crafting''', '''smelting''', '''blasting''' and '''brewing'''. Edible.
 | <img src="https://github.com/user-attachments/assets/eb0029bb-f4f5-4cdc-927f-334199c68b72">
 |}
 {| 
 | == Great Potato ==
 Purified version of '''Great Poisonous Potato''' without any poison effects.<br>
 Edible and restores 6 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Damage Resistance I''' (5 seconds)<br><br>
-Usable in '''crafting''' and '''brewing'''.
+Usable in '''crafting''' and '''brewing'''. Edible.
 | <img src="https://github.com/user-attachments/assets/6d870ee2-f886-46a7-ac3e-99057dfffe33">
 |}
 {| 
 | == Golden Great Potato ==
 It's a next potato upgrade that grants you more power.<br>
 Edible and restores 10 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Damage Resistance II''' (5 seconds), '''Regeneration II''' (3.5 seconds), <u>Removes all other effects</u><br><br>
-Usable in '''crafting''' and '''brewing'''.
+Usable in '''crafting''' and '''brewing'''. Edible.
 | <img src="https://github.com/user-attachments/assets/de6e5442-3e3a-49ba-86d6-69df0f3b6206">
 |}
 {| 
 | == Netherite Potato ==
 Final potato upgrade that grants you incredible power and brewing opportunities.<br>
 Edible and restores 20 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Damage Resistance IV''' (10 seconds), '''Regeneration III''' (10 seconds),<br> '''Absorption III''' (25 seconds), '''Damage Boost III''' (10 seconds),<br> '''Night Vision III''' (25 seconds), '''Water Breathing I''' (25 seconds), <u>Removes all other effects</u><br><br>
-Usable in '''brewing'''.
+Usable in '''brewing'''. Edible.
 | <img src="https://github.com/user-attachments/assets/34654a78-728d-4e65-81f8-96845fe72957">
+|}
+{| 
+| == Potato Shard ==
+Utility item that utilizes item durability in crafting and '''not edible'''.<br>
+'''Durability''': 3<br>
+'''Can be enchanted with''': Unbreaking<br><br>
+Usable in '''brewing'''.
+| <img src="https://github.com/user-attachments/assets/1eee34ff-716e-4720-891e-c066470e434e">
 |}
