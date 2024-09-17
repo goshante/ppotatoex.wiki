@@ -1,0 +1,40 @@
+{| 
+| == Potion of Netherite Potato ==
+Notice that this potion and the most of potions described<br>
+below are using <u>Thick Potion</u> as a base.<br><br>
+Very strong potion that grants you many effects<br>
+and [[Potato Reinforcement]] effect. There is a dedicated [[Potato Reinforcement|article]]<br>
+for this effect. Please, read if you want to know what does this potion do.
+'''Durability''': 8<br>
+'''Can be enchanted with''': (Not allowed)<br>
+Granted Effects: '''Potato Reinforcement II (Level III for stronger version)'''<br>
+(20 seconds regular version, 60 longer and 12.5 stronger)<br><br>
+Usable in '''crafting''', '''brewing''' and as a drink.
+| <img src="https://github.com/user-attachments/assets/1ec043f3-4cee-4f1a-9852-25a8faf1fb90">
+|}
+{| 
+| == Bottle of Potato Poison ==
+Not a potion. Utility item that utilizes item durability in crafting and '''drinkable'''.<br>
+'''Durability''': 8<br>
+'''Can be enchanted with''': (Not allowed)<br>
+Granted Effects: '''Poison IV''' (15 seconds and 100% chance)<br><br>
+Usable in '''crafting''', '''brewing''' and as a drink.
+| <img src="https://github.com/user-attachments/assets/7b7fb317-b8ac-4ac2-9f4b-ae53cdaa616c">
+|}
+{| 
+| == Potion of Reflection ==
+The effect of this potion grants you a power<br>
+to <u>reflect 100% of incoming damage</u> from all<br>
+mobs and players. Reflected damage is applied<br>
+to damage source entity and ignores all armor.<br>
+Reflected damage counts as a received damage, but<br>
+it is fully blocked.<br><br>
+
+Cannot protect from fall, drown,<br>
+starve, thorns, cramming, suffocating, lava, cactus,<br>
+freezing, explosion and another reflected damage. <br>
+'''Duration''': 7.5 seconds (15 for longer potion)<br>
+Granted Effects: '''Reflection I'''<br><br>
+Usable in '''crafting''', '''brewing''' and as a drink.
+| <img src="https://github.com/user-attachments/assets/bdd142d7-e62c-4d00-a573-4402c41dcfb6">
+|}
