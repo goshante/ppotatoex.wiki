@@ -1,0 +1,23 @@
+{| 
+| == Great Poisonous Potato ==
+This is the first item you'll be interested to craft.<br>
+It is still edible, restores 4 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">). Gives you a Poison effect for 15 seconds.<br><br>
+Usable in '''crafting''' and '''brewing'''.
+| <img src="https://github.com/user-attachments/assets/eb0029bb-f4f5-4cdc-927f-334199c68b72">
+|}
+{| 
+| == Great Potato ==
+Purified version of '''Great Poisonous Potato''' without any poison effects.<br>
+Edible and restores 6 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">). Grants a '''Damage Resistance I''' effect for 5 seconds.<br><br>
+Usable in '''crafting''' and '''brewing'''.
+| <img src="https://github.com/user-attachments/assets/6d870ee2-f886-46a7-ac3e-99057dfffe33">
+|}
+{| 
+| == Great Potato ==
+Purified version of '''Great Poisonous Potato''' without any poison effects.<br>
+Edible and restores 6 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">). Grants a '''Damage Resistance I''' effect for 5 seconds.<br><br>
+Usable in '''crafting''' and '''brewing'''.
+| <img src="https://github.com/user-attachments/assets/6d870ee2-f886-46a7-ac3e-99057dfffe33">
+|}
+
+
