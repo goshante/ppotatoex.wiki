@@ -93,14 +93,31 @@ Usable in '''brewing''', as a potion  and for crafting arrows.
 |}
 {| 
 | == Extra Strong Potions ==
-Grants Haste effect from Minecraft (Increases mining speed).<br><br>
+If you add [[Crafting recipes|Netherite Potato]] as a catalyst with any simple<br>
+Minecraft potion that supports stronger versions you will get Extra Strong<br>
+version of this potion.<br><br>
 
-'''Base''': [Any simple Minecraft potion that has stronger versions]<br>
+'''Base''': <i><u>Any simple Minecraft potion that has stronger versions</u
+![poison_potion](https://github.com/user-attachments/assets/b562b94c-b49b-450e-9ea5-a04fb6edcdca)
+></i><br>
 '''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
 '''Duration''': Same as simple version<br>
 Granted Effects: Same as simple potion, but always level V (Level III for Haste)<br>
 '''Available forms''': Regular, Splash, Lingering<br><br>
 Usable as a potion and for crafting arrows.
-| <img src="https://github.com/user-attachments/assets/f43671a5-a8d3-4f2b-8253-64838d147025">
+| <img src="https://github.com/user-attachments/assets/6e4a8a9f-c219-4c26-ba98-6e1f6e31a589">
 |}
-![extra_strong](https://github.com/user-attachments/assets/6e4a8a9f-c219-4c26-ba98-6e1f6e31a589)
+{| 
+| == Potion of Poison ==
+As a bonus you can brew a regular Minecraft Potion of Poison<br>
+with a Bottle of Potato Poison. When potion is brewed it<br>
+consumes durability of a poison bottle instead of whole item.<br><br>
+
+'''Base''': Thick Potion<br>
+'''Catalyst''': Bottle of Potato Poison<br>
+'''Duration''': Default Minecraft Potion of Poison duration<br>
+Granted Effects: '''Poison I'''<br>
+'''Available forms''': Regular, Stronger, Extra Strong, Longer, Splash, Lingering<br><br>
+Usable in '''brewing''', as a potion  and for crafting arrows.
+| <img src="https://github.com/user-attachments/assets/5cc44942-8042-48fc-9b9f-829f47274471">
+|}
