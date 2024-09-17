@@ -13,7 +13,7 @@ Usable as a '''Poisonous Potato''' storage block and as a building block.<br>'''
 {| 
 | == Great Poisonous Potato ==
 This is the first item you'll be interested to craft. And yes, it is still poisonous.<br>
-It is still edible, restores 4 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Poison IV''' (15 seconds)<br><br>
+It is still edible, restores 4 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7"><img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Poison IV''' (15 seconds and 100% chance)<br><br>
 Usable in '''crafting''', '''smelting''', '''blasting''' and '''brewing'''. Edible.
 | <img src="https://github.com/user-attachments/assets/eb0029bb-f4f5-4cdc-927f-334199c68b72">
 |}
@@ -46,3 +46,28 @@ Utility item that utilizes item durability in crafting and '''not edible'''.<br>
 Usable in '''brewing'''.
 | <img src="https://github.com/user-attachments/assets/1eee34ff-716e-4720-891e-c066470e434e">
 |}
+{| 
+| == Poisonous Potato ==
+Default Poisonous Potato from Minecraft and it's actually craftable.<br>
+Uses '''Potato Shard''' and 3 [[Brewing recipes|Bottle of Potato Poison]] in it's recipe.<br>
+Restores 2 hunger points (<img src="https://github.com/user-attachments/assets/79eabb72-66c6-4195-bdf7-d986bf4cb6f7">).<br>Granted Effects: '''Poison I''' (5 seconds and 60% chance)<br><br>
+Usable in '''crafting'''. Edible.
+| <img src="https://github.com/user-attachments/assets/f9ecdaef-8d5d-4da9-8d20-b8043acdd664">
+|}
+{| 
+| == Fermented Spider Eye ==
+Alternative recipe for Fermented Spider Eye from Minecraft.<br>
+Uses [[Brewing recipes|Bottle of Potato Poison]] in it's recipe.<br><br>
+Usable in '''brewing'''.
+| <img src="https://github.com/user-attachments/assets/7be3fbf8-0b35-4143-a626-47a30a0dbbd0">
+|}
+{| 
+| == Arrow or Poison ==
+Alternative recipe for Arrow of Poison from Minecraft.<br>
+Uses [[Brewing recipes|Bottle of Potato Poison]] in it's recipe.<br>
+Applied Effects: '''Poison I''' (5 seconds)<br><br><br><br>
+Usable in '''combat'''.
+| <img src="https://github.com/user-attachments/assets/eca6ad85-4b2b-4b91-b253-1c7f544149cb">
+|}
+
+
