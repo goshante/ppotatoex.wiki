@@ -97,9 +97,7 @@ If you add [[Crafting recipes|Netherite Potato]] as a catalyst with any simple<b
 Minecraft potion that supports stronger versions you will get Extra Strong<br>
 version of this potion.<br><br>
 
-'''Base''': <i><u>Any simple Minecraft potion that has stronger versions</u
-![poison_potion](https://github.com/user-attachments/assets/b562b94c-b49b-450e-9ea5-a04fb6edcdca)
-></i><br>
+'''Base''': <i><u>Any simple Minecraft potion that has stronger versions</u></i><br>
 '''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
 '''Duration''': Same as simple version<br>
 Granted Effects: Same as simple potion, but always level V (Level III for Haste)<br>
