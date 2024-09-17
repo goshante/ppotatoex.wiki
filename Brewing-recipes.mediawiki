@@ -4,8 +4,8 @@ Notice that this potion and the most of potions described<br>
 below are using <u>Thick Potion</u> as a base.<br><br>
 Very strong potion that grants you many effects<br>
 and [[Potato Reinforcement]] effect. There is a dedicated [[Potato Reinforcement|article]]<br>
-for this effect. Please, read if you want to know what does this potion do.
-'''Durability''': 8<br>
+for this effect. Please, read if you want to know what does this potion do.<br><br>
+'''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
 '''Can be enchanted with''': (Not allowed)<br>
 Granted Effects: '''Potato Reinforcement II (Level III for stronger version)'''<br>
 (20 seconds regular version, 60 longer and 12.5 stronger)<br><br>
@@ -15,8 +15,9 @@ Usable in '''crafting''', '''brewing''' and as a drink.
 {| 
 | == Bottle of Potato Poison ==
 Not a potion. Utility item that utilizes item durability in crafting and '''drinkable'''.<br>
+'''Catalyst''': [[Crafting recipes|Great Poisonous Potato]]<br>
 '''Durability''': 8<br>
-'''Can be enchanted with''': (Not allowed)<br>
+'''Can be enchanted with''': (Not allowed)<br><br>
 Granted Effects: '''Poison IV''' (15 seconds and 100% chance)<br><br>
 Usable in '''crafting''', '''brewing''' and as a drink.
 | <img src="https://github.com/user-attachments/assets/7b7fb317-b8ac-4ac2-9f4b-ae53cdaa616c">
@@ -32,7 +33,8 @@ it is fully blocked.<br><br>
 
 Cannot protect from fall, drown,<br>
 starve, thorns, cramming, suffocating, lava, cactus,<br>
-freezing, explosion and another reflected damage. <br>
+freezing, explosion and another reflected damage. <br><br>
+'''Catalyst''': [[Crafting recipes|Golden Great Potato]]<br>
 '''Duration''': 7.5 seconds (15 for longer potion)<br>
 Granted Effects: '''Reflection I'''<br><br>
 Usable in '''crafting''', '''brewing''' and as a drink.
