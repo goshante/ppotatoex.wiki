@@ -93,9 +93,8 @@ Usable in '''brewing''', as a potion  and for crafting arrows.
 |}
 {| 
 | == Extra Strong Potions ==
-If you add [[Crafting recipes|Netherite Potato]] as a catalyst with any simple<br>
-Minecraft potion that supports stronger versions you will get Extra Strong<br>
-version of this potion.<br><br>
+If you add [[Crafting recipes|Netherite Potato]] as a catalyst with any simple Minecraft potion that supports stronger<br>
+versions you will get Extra Strong version of this potion.<br><br>
 
 '''Base''': <i><u>Any simple Minecraft potion that has stronger versions</u></i><br>
 '''Catalyst''': [[Crafting recipes|Netherite Potato]]<br>
