@@ -69,7 +69,7 @@ But Weakness effect is always applied.<br>
 Teleportation can only be applied to players, while<br>
 Weakness effect is applied to every affected entity.<br><br>
 
-Can teleport is cross-dimensional.<br><br>
+Teleport works across dimensions.<br><br>
 
 '''Base''': Potion of Darkness<br>
 '''Catalyst''': Fermented Spider Eye<br>
